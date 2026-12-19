@@ -1,8 +1,8 @@
 """Read-through cache of resolved permissions (ADR-014)."""
 import json
 
-# ADR-014: permissions are cached for 15 minutes per user.
-PERMISSION_CACHE_TTL_SECONDS = 900
+# Raised to 30 minutes: permission reads spiked again at peak.
+PERMISSION_CACHE_TTL_SECONDS = 1800
 
 
 def cache_key(user_id: str) -> str:
