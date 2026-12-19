@@ -1,6 +1,6 @@
 # ADR-014: Cache authorization permissions for 15 minutes
 
-Status: Accepted (2026-03-04). Owner: Platform Security.
+Status: Superseded by ADR-022 (2026-12-19).
 
 ## Context
 The authorization service reads role grants from PostgreSQL on every request. At peak checkout traffic the permissions table serves 42k reads per second and adds 38 ms p95 latency.
